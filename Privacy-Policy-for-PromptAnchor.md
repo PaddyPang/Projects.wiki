@@ -16,7 +16,7 @@ The extension does not collect browsing history, personal identifiers, account i
 
 ### 2. **Website Content Access**
 
-PromptAnchor temporarily reads website content on supported AI chat pages in order to detect user-authored prompts and display them in a navigable list.
+PromptAnchor temporarily reads website content on webpages where the extension is enabled in order to detect user-authored prompts and display them in a navigable list.
 
 This content is:
 
@@ -51,9 +51,10 @@ No data is used for tracking, profiling, advertising, or analytics purposes.
 PromptAnchor may request the following permissions:
 
 * **Storage**: To store local user preferences and configuration settings.
-* **Active Tab / Host Access**: To read page content on supported AI chat platforms for prompt detection and navigation.
+* **Active Tab**: To access the currently active page when the user interacts with the extension.
+* **Host Access (All URLs)**: To read page content on webpages where the extension is enabled for the sole purpose of detecting user-authored prompts and enabling in-page navigation.
 
-These permissions are strictly limited to fulfilling the extension’s single purpose and are not used to monitor user activity beyond the current page.
+These permissions are strictly limited to fulfilling the extension’s single purpose and are not used to monitor browsing behavior, collect browsing history, or transmit website content.
 
 ---
 
